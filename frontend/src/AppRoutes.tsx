@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./layouts/layout.tsx";
 import HomePage from "./pages/HomePage.tsx";
+import AuthCallbackPage from "./pages/AuthCallbackPage.tsx";
 
 export default function AppRoutes() {
   return (
@@ -13,6 +14,7 @@ export default function AppRoutes() {
           </Layout>
         }
       />
+      <Route path="/auth-callback" element={<AuthCallbackPage />} />
       <Route path="/user-profile" element={<span>USER PROFILE</span>} />
       <Route path="*" element={<Navigate to="/" />} />
     </Routes>
